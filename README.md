@@ -27,7 +27,6 @@ cd ..
 Create local environment files from the examples. From the project root:
 
 ```sh
-cp .env.example .env
 cp server/.env.example server/.env
 ```
 
