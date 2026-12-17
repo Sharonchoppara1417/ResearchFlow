@@ -1,8 +1,23 @@
+# Dependencies
 node_modules/
+
+# Environment files
 .env
 .env.*
 !.env.example
-data/
+
+# Build output
+dist/
+
+# Database files
+server/data/
 *.db
 *.sqlite
 *.sqlite3
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
