@@ -72,3 +72,4 @@ Run the frontend production build:
 ```sh
 npm run build
 ```
+Cloudfare deployment integration verified
